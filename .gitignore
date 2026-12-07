@@ -1,0 +1,10 @@
+# Generated output (rerun the script to recreate)
+titanic_clean.csv
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS / editor junk
+.DS_Store
+.vscode/
